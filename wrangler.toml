@@ -1,12 +1,10 @@
 name = "edge-node"
-main = "_worker.js"
+pages_build_output_dir = "."
 compatibility_date = "2025-11-04"
-keep_vars = true
 
 [[kv_namespaces]]
 binding = "KV"
 id = "63a548698db84c06a75a71d130f06b2a"
-
 
 
 
